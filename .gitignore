@@ -1,0 +1,11 @@
+.wrangler/
+node_modules/
+.env
+.env.*
+.dev.vars*
+*.log
+.DS_Store
+Thumbs.db
+HANDOFF*
+PRD*
+PROJECT_NOTES*

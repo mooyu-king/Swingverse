@@ -1,0 +1,22 @@
+{
+  "name": "Swingverse Game",
+  "short_name": "Swingverse",
+  "description": "Swing over the city and race seven rings every day.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffcc32",
+  "background_color": "#fff9e9",
+  "icons": [
+    {
+      "src": "/swingversegame-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/swingversegame-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
