@@ -1,0 +1,1 @@
+const origins=["https://grandcityautovigame.com"];addEventListener('message',e=>{if(e.source===parent&&origins.includes(e.origin)&&e.data==='check-game'&&document.querySelector('#launch,#view button'))parent.postMessage('game-ready',e.origin)})

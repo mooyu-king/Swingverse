@@ -1,0 +1,8 @@
+
+# Partner players
+/play/*
+  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com
+  X-Robots-Tag: noindex
+/play-daily/*
+  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com
+  X-Robots-Tag: noindex
