@@ -1,8 +1,8 @@
 
 # Partner players
 /play/*
-  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com
+  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com https://bloodmoney2.app https://penfight.org https://frankiesfunhouse.org https://cobb-can-move.net https://templeofthejackal.com https://daggerfall.online
   X-Robots-Tag: noindex
 /play-daily/*
-  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com
+  Content-Security-Policy: frame-ancestors https://grandcityautovigame.com https://bloodmoney2.app https://penfight.org https://frankiesfunhouse.org https://cobb-can-move.net https://templeofthejackal.com https://daggerfall.online
   X-Robots-Tag: noindex
